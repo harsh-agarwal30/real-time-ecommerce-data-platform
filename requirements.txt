@@ -1,0 +1,2 @@
+Faker==40.35.0
+kafka-python==3.0.9
